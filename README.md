@@ -4,8 +4,8 @@
 |---|---|
 | **Name** | Mukesh Booma NagendraKumar |
 | **Register No.** | 44110507 |
-| **Course** | B.E. Computer Science and Engineering (3rd year), Sathyabama Institute of Science and Technology |
-| **Task** | AI Portfolio: prompt engineering and AI-assisted development |
+| **Programme** | B.E. Computer Science and Engineering (3rd year), Sathyabama Institute of Science and Technology |
+| **Course** | My_AI_Portfolio |
 
 ## Skills shown
 
