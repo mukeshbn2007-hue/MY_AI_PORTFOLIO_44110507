@@ -50,3 +50,5 @@ pip install -r requirements.txt
 cp .env.example .env     # add your GROQ_API_KEY
 streamlit run app.py
 ```
+
+Live link : https://myaiportfolio44110507-dqg4w8iisvkkur5p4fgrq3.streamlit.app/
